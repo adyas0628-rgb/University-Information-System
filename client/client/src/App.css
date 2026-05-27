@@ -1,0 +1,39 @@
+*{
+  background-color: rgb(241, 243, 142);
+  padding: 5px;
+  text-align: center;
+}
+.main-div{
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center; 
+  
+}
+h1{
+  font-size: 58px;
+}
+.btn-container{
+  display: flex;
+  gap: 50px;
+}
+.list{
+  border: 2px solid black;
+  list-style: none;
+  padding: 10px;
+  width: 300px;
+}
+button{
+  padding: 15px 16px;
+  background-color:#5d398b;
+  color: aliceblue;
+  cursor: pointer;
+  box-shadow:30px;
+  border-radius: 6px;
+}
+button:hover{
+  background-color:blueviolet;
+
+}
